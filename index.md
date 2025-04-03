@@ -1,4 +1,4 @@
 ---
-title: Tasokare Hotel: Tsubomi English Guide
+title: Tasokare Hotel- Tsubomi English Guide
 ---
 
