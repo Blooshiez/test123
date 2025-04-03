@@ -1,4 +1,4 @@
 ---
-title: Welcome to my blog
+title: Tasokare Hotel: Tsubomi English Guide
 ---
 
